@@ -103,8 +103,12 @@ Even if it's just your friend. These meetings can drag on and become high-pressu
 Lastly: Be mentally prepared. Don't let them get you down. Understand your rights and stand by them.
 At the end of the day, it's a job. This can be a depressing process. And from someone who has also sat on the other side of the table, sometimes making the process depressing is kind of the point. People quitting on their own is cheap.
 
+## RE: Personal Note
+
 NOTE: Any donations would be welcomed. All this advices and ideas come not just trial and error, but the best parts of high amounts of paid advice from Lawyers in NSW. If you want to thank me, please send some monero my way:
 
 8ATuhuHsGhpBnkAyviMqayA66hT5ySgKodcer3Y4dGCM3D8f6UiLbgsRQTWTNDshr3h8m2QmKqWYwXAuG4fxq8X79ccZ261
+
+## RE: Please spread and use as you see fit.
 
 Feel free to repost this as much as possible, submit edits, updates and improvements to this. My goal truley is to help people in this scenario as it sucks and corporations need to be more fair to staff.
